@@ -10,13 +10,13 @@
         },
         "WELSPUNLIV.NS": {
             "shares": 120,
-            "peak": 280.3500061035156,
+            "peak": 285.5199890136719,
             "entry_price": 264.57000732421875,
             "entry_date": "2026-11-04"
         },
         "CUPID.NS": {
             "shares": 94,
-            "peak": 384.79998779296875,
+            "peak": 389.5,
             "entry_price": 336.5,
             "entry_date": "2026-11-04"
         },
@@ -34,7 +34,7 @@
         },
         "ANANDRATHI.NS": {
             "shares": 13,
-            "peak": 2410.0,
+            "peak": 2412.199951171875,
             "entry_price": 2296.0,
             "entry_date": "2026-11-04"
         },
@@ -76,7 +76,7 @@
         },
         "RUBICON.NS": {
             "shares": 18,
-            "peak": 1851.699951171875,
+            "peak": 1869.300048828125,
             "entry_price": 1716.800048828125,
             "entry_date": "2026-11-04"
         },
@@ -88,10 +88,10 @@
         },
         "PTCIL.NS": {
             "shares": 1,
-            "peak": 24875.0,
+            "peak": 25460.0,
             "entry_price": 24410.0,
             "entry_date": "2026-11-04"
         }
     },
-    "last_updated": "2026-11-27"
+    "last_updated": "2026-11-30"
 }
