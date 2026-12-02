@@ -4,25 +4,25 @@
     "holdings": {
         "LAURUSLABS.NS": {
             "shares": 17,
-            "peak": 2505.0,
+            "peak": 2563.5,
             "entry_price": 1866.199951171875,
             "entry_date": "2026-08-25"
         },
         "WELSPUNLIV.NS": {
             "shares": 120,
-            "peak": 285.5199890136719,
+            "peak": 288.5,
             "entry_price": 264.57000732421875,
             "entry_date": "2026-11-04"
         },
         "CUPID.NS": {
             "shares": 94,
-            "peak": 389.5,
+            "peak": 433.0,
             "entry_price": 336.5,
             "entry_date": "2026-11-04"
         },
         "GLAND.NS": {
             "shares": 10,
-            "peak": 3385.89990234375,
+            "peak": 3445.5,
             "entry_price": 3159.0,
             "entry_date": "2026-11-04"
         },
@@ -34,7 +34,7 @@
         },
         "ANANDRATHI.NS": {
             "shares": 13,
-            "peak": 2412.199951171875,
+            "peak": 2421.0,
             "entry_price": 2296.0,
             "entry_date": "2026-11-04"
         },
@@ -46,13 +46,13 @@
         },
         "SANSERA.NS": {
             "shares": 7,
-            "peak": 4798.39990234375,
+            "peak": 4984.0,
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
         "SHYAMMETL.NS": {
             "shares": 25,
-            "peak": 1332.300048828125,
+            "peak": 1363.300048828125,
             "entry_price": 1231.4000244140625,
             "entry_date": "2026-11-04"
         },
@@ -64,7 +64,7 @@
         },
         "INDHOTEL.NS": {
             "shares": 37,
-            "peak": 912.0,
+            "peak": 913.0,
             "entry_price": 849.0,
             "entry_date": "2026-11-04"
         },
@@ -76,22 +76,22 @@
         },
         "RUBICON.NS": {
             "shares": 18,
-            "peak": 1869.300048828125,
+            "peak": 1962.0,
             "entry_price": 1716.800048828125,
             "entry_date": "2026-11-04"
         },
         "SONACOMS.NS": {
             "shares": 35,
-            "peak": 926.0,
+            "peak": 935.7999877929688,
             "entry_price": 893.7000122070312,
             "entry_date": "2026-11-04"
         },
         "PTCIL.NS": {
             "shares": 1,
-            "peak": 25460.0,
+            "peak": 26345.0,
             "entry_price": 24410.0,
             "entry_date": "2026-11-04"
         }
     },
-    "last_updated": "2026-11-30"
+    "last_updated": "2026-12-02"
 }
