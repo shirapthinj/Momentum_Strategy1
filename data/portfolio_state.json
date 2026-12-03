@@ -10,7 +10,7 @@
         },
         "WELSPUNLIV.NS": {
             "shares": 120,
-            "peak": 288.5,
+            "peak": 291.04998779296875,
             "entry_price": 264.57000732421875,
             "entry_date": "2026-11-04"
         },
@@ -22,7 +22,7 @@
         },
         "GLAND.NS": {
             "shares": 10,
-            "peak": 3445.5,
+            "peak": 3471.800048828125,
             "entry_price": 3159.0,
             "entry_date": "2026-11-04"
         },
@@ -34,7 +34,7 @@
         },
         "ANANDRATHI.NS": {
             "shares": 13,
-            "peak": 2421.0,
+            "peak": 2425.0,
             "entry_price": 2296.0,
             "entry_date": "2026-11-04"
         },
@@ -46,13 +46,13 @@
         },
         "SANSERA.NS": {
             "shares": 7,
-            "peak": 4984.0,
+            "peak": 5078.2998046875,
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
         "SHYAMMETL.NS": {
             "shares": 25,
-            "peak": 1363.300048828125,
+            "peak": 1364.300048828125,
             "entry_price": 1231.4000244140625,
             "entry_date": "2026-11-04"
         },
@@ -82,16 +82,16 @@
         },
         "SONACOMS.NS": {
             "shares": 35,
-            "peak": 935.7999877929688,
+            "peak": 969.0,
             "entry_price": 893.7000122070312,
             "entry_date": "2026-11-04"
         },
         "PTCIL.NS": {
             "shares": 1,
-            "peak": 26345.0,
+            "peak": 27405.0,
             "entry_price": 24410.0,
             "entry_date": "2026-11-04"
         }
     },
-    "last_updated": "2026-12-02"
+    "last_updated": "2026-12-03"
 }
