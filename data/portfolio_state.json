@@ -28,31 +28,31 @@
         },
         "COFORGE.NS": {
             "shares": 15,
-            "peak": 2252.0,
+            "peak": 2268.5,
             "entry_price": 2060.0,
             "entry_date": "2026-11-04"
         },
         "ANANDRATHI.NS": {
             "shares": 13,
-            "peak": 2440.0,
+            "peak": 2443.0,
             "entry_price": 2296.0,
             "entry_date": "2026-11-04"
         },
         "ATHERENERG.NS": {
             "shares": 17,
-            "peak": 1979.199951171875,
+            "peak": 2032.9000244140625,
             "entry_price": 1840.0,
             "entry_date": "2026-11-04"
         },
         "SANSERA.NS": {
             "shares": 7,
-            "peak": 5132.60009765625,
+            "peak": 5187.7998046875,
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
         "SHYAMMETL.NS": {
             "shares": 25,
-            "peak": 1364.300048828125,
+            "peak": 1371.300048828125,
             "entry_price": 1231.4000244140625,
             "entry_date": "2026-11-04"
         },
@@ -93,5 +93,5 @@
             "entry_date": "2026-11-04"
         }
     },
-    "last_updated": "2026-12-08"
+    "last_updated": "2026-12-09"
 }
