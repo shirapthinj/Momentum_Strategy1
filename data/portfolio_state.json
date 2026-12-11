@@ -1,5 +1,5 @@
 {
-    "cash": 16825.508819580078,
+    "cash": 6026.508819580078,
     "initial_capital": 500000.0,
     "holdings": {
         "LAURUSLABS.NS": {
@@ -16,13 +16,13 @@
         },
         "CUPID.NS": {
             "shares": 94,
-            "peak": 453.75,
+            "peak": 470.1000061035156,
             "entry_price": 336.5,
             "entry_date": "2026-11-04"
         },
         "GLAND.NS": {
             "shares": 10,
-            "peak": 3471.800048828125,
+            "peak": 3489.89990234375,
             "entry_price": 3159.0,
             "entry_date": "2026-11-04"
         },
@@ -40,13 +40,13 @@
         },
         "ATHERENERG.NS": {
             "shares": 17,
-            "peak": 2032.9000244140625,
+            "peak": 2035.0,
             "entry_price": 1840.0,
             "entry_date": "2026-11-04"
         },
         "SANSERA.NS": {
             "shares": 7,
-            "peak": 5187.7998046875,
+            "peak": 5391.7998046875,
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
@@ -82,16 +82,16 @@
         },
         "SONACOMS.NS": {
             "shares": 35,
-            "peak": 979.0,
+            "peak": 983.7999877929688,
             "entry_price": 893.7000122070312,
             "entry_date": "2026-11-04"
         },
-        "PTCIL.NS": {
-            "shares": 1,
-            "peak": 27625.0,
-            "entry_price": 24410.0,
-            "entry_date": "2026-11-04"
+        "NAVINFLUOR.NS": {
+            "shares": 3,
+            "peak": 11508.0,
+            "entry_price": 11508.0,
+            "entry_date": "2026-12-10"
         }
     },
-    "last_updated": "2026-12-09"
+    "last_updated": "2026-12-10"
 }
