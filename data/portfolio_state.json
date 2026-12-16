@@ -10,7 +10,7 @@
         },
         "WELSPUNLIV.NS": {
             "shares": 120,
-            "peak": 291.04998779296875,
+            "peak": 291.1000061035156,
             "entry_price": 264.57000732421875,
             "entry_date": "2026-11-04"
         },
@@ -40,13 +40,13 @@
         },
         "ATHERENERG.NS": {
             "shares": 17,
-            "peak": 2056.300048828125,
+            "peak": 2061.0,
             "entry_price": 1840.0,
             "entry_date": "2026-11-04"
         },
         "SANSERA.NS": {
             "shares": 7,
-            "peak": 5391.7998046875,
+            "peak": 5413.10009765625,
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
@@ -82,7 +82,7 @@
         },
         "SONACOMS.NS": {
             "shares": 35,
-            "peak": 994.6500244140625,
+            "peak": 999.0,
             "entry_price": 893.7000122070312,
             "entry_date": "2026-11-04"
         },
