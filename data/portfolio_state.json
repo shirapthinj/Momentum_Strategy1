@@ -4,7 +4,7 @@
     "holdings": {
         "LAURUSLABS.NS": {
             "shares": 17,
-            "peak": 2785.0,
+            "peak": 2837.0,
             "entry_price": 1866.199951171875,
             "entry_date": "2026-08-25"
         },
@@ -40,7 +40,7 @@
         },
         "ATHERENERG.NS": {
             "shares": 17,
-            "peak": 2053.300048828125,
+            "peak": 2056.300048828125,
             "entry_price": 1840.0,
             "entry_date": "2026-11-04"
         },
@@ -64,7 +64,7 @@
         },
         "INDHOTEL.NS": {
             "shares": 37,
-            "peak": 913.0,
+            "peak": 914.4000244140625,
             "entry_price": 849.0,
             "entry_date": "2026-11-04"
         },
@@ -76,7 +76,7 @@
         },
         "RUBICON.NS": {
             "shares": 18,
-            "peak": 1999.5999755859375,
+            "peak": 2126.10009765625,
             "entry_price": 1716.800048828125,
             "entry_date": "2026-11-04"
         },
@@ -93,5 +93,5 @@
             "entry_date": "2026-12-10"
         }
     },
-    "last_updated": "2026-12-15"
+    "last_updated": "2026-12-16"
 }
