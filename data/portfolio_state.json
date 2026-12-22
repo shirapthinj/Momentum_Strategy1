@@ -4,7 +4,7 @@
     "holdings": {
         "LAURUSLABS.NS": {
             "shares": 17,
-            "peak": 2837.0,
+            "peak": 2860.0,
             "entry_price": 1866.199951171875,
             "entry_date": "2026-08-25"
         },
@@ -93,5 +93,5 @@
             "entry_date": "2026-12-10"
         }
     },
-    "last_updated": "2026-12-21"
+    "last_updated": "2026-12-22"
 }
