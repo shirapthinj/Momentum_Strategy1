@@ -1,10 +1,10 @@
 {
-    "cash": 6026.508819580078,
+    "cash": 10796.508209228516,
     "initial_capital": 500000.0,
     "holdings": {
         "LAURUSLABS.NS": {
             "shares": 17,
-            "peak": 2860.0,
+            "peak": 2881.300048828125,
             "entry_price": 1866.199951171875,
             "entry_date": "2026-08-25"
         },
@@ -50,12 +50,6 @@
             "entry_price": 4430.7998046875,
             "entry_date": "2026-11-04"
         },
-        "SHYAMMETL.NS": {
-            "shares": 25,
-            "peak": 1371.300048828125,
-            "entry_price": 1231.4000244140625,
-            "entry_date": "2026-11-04"
-        },
         "PVRINOX.NS": {
             "shares": 20,
             "peak": 1740.0999755859375,
@@ -91,7 +85,13 @@
             "peak": 12090.0,
             "entry_price": 11508.0,
             "entry_date": "2026-12-10"
+        },
+        "FORCEMOT.NS": {
+            "shares": 1,
+            "peak": 26720.0,
+            "entry_price": 26720.0,
+            "entry_date": "2026-12-23"
         }
     },
-    "last_updated": "2026-12-22"
+    "last_updated": "2026-12-23"
 }
